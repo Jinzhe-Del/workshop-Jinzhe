@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ポモドーロタイマー</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+  <script src="/static/js/timer.js" defer></script>
+  <script src="/static/js/app.js" defer></script>
+</head>
+<body>
+  <main class="app" aria-labelledby="app-title">
+    <header class="app-header">
+      <h1 id="app-title">ポモドーロタイマー</h1>
+      <div class="window-controls" aria-hidden="true">
+        <span class="window-control window-control--minimize"></span>
+        <span class="window-control window-control--maximize"></span>
+        <span class="window-control window-control--close">×</span>
+      </div>
+    </header>
+
+    <section class="timer-panel" aria-label="タイマー">
+      <p class="timer-mode" aria-live="polite">作業中</p>
+
+      <div class="timer-ring" role="img" aria-label="残り25分">
+        <div class="timer-ring__progress">
+          <div class="timer-ring__inner">
+            <time class="timer-value" datetime="PT25M">25:00</time>
+          </div>
+        </div>
+      </div>
+
+      <div class="timer-actions">
+        <button id="start-button" class="button button--primary" type="button">開始</button>
+        <button id="reset-button" class="button button--secondary" type="button">リセット</button>
+      </div>
+    </section>
+
+    <section class="progress-card" aria-labelledby="progress-title">
+      <h2 id="progress-title">今日の進捗</h2>
+      <div class="progress-summary">
+        <div class="progress-item">
+          <strong class="progress-value progress-value--blue">4</strong>
+          <span>完了</span>
+        </div>
+        <div class="progress-item progress-item--time">
+          <strong class="progress-value progress-value--large">1時間40分</strong>
+          <span>集中時間</span>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

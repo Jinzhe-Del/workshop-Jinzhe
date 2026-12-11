@@ -1,0 +1,7 @@
+{
+  "name": "pomodoro",
+  "private": true,
+  "scripts": {
+    "test": "node --test static/js/*.test.js"
+  }
+}
